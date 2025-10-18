@@ -29,6 +29,7 @@ public class HomePageTest extends TestBase {
 		System.out.println(driver.getTitle());
 	String title=driver.getTitle();
 		Assert.assertEquals(title, "Rediffmail Free Unlimited Storage");
+		System.out.println("just checking");
 		
 	}
 	
